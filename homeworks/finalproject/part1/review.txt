@@ -1,0 +1,155 @@
+CSE 20133 - Final Project Part 1 - Flight Readiness Review
+TEAM REPORT
+
+Fill in every section, save or print this file as a PDF, and have ONE
+teammate upload it to the Final Project - Part 1 assignment in Canvas.
+Every answer should cite your own tool output, file names, and line numbers.
+
+==============================================================================
+SECTION 1 - TEAM
+==============================================================================
+
+Team name:
+Canvas group:
+
+Name                      NetID        Primary responsibility
+1.
+2.
+3.
+4.
+
+Final code location: the fp1 folder in the dropbox of (name and NetID):
+
+
+==============================================================================
+SECTION 2 - BASELINE (Part 1: run every tool on the starter BEFORE changing it)
+==============================================================================
+
+For each command, paste the summary lines asked for.
+
+make test       (the final "passed, failed" line, and the name of every FAIL):
+
+
+make release    (the final "passed, failed" line):
+
+
+make sanitize   (the first runtime error or SUMMARY line for each of the five runs):
+
+
+make valgrind   (the ERROR SUMMARY line for each of the five runs, and any
+                 "definitely lost" line):
+
+
+make analyze    (every line that contains "error:"):
+
+
+make p10        (the full summary that p10check prints):
+
+
+==============================================================================
+SECTION 3 - FINDINGS LOG
+==============================================================================
+
+One entry for every defect or rule violation you found, whether a tool reported
+it or you found it by reading the code. Number them F-1, F-2, and so on.
+Copy the block below for each finding.
+
+  Finding:      F-
+  Found by:     (test name, sanitize, valgrind, analyze, p10, or code review)
+  Where:        (file, function, and line in the STARTER)
+  Rule:         (Power of Ten rule number and/or SEI CERT C rule, Reading 34-1)
+  Real defect or false positive:
+  What could happen in flight (one sentence):
+  Resolution:   (what you changed, or the deviation number that covers it)
+
+
+==============================================================================
+SECTION 4 - DEVIATIONS
+==============================================================================
+
+Copy each deviation here exactly as it appears at the top of hk_monitor.c.
+
+  DEVIATION D-1
+    Rule:
+    Finding:
+    Why:
+    Evidence:
+    Reviewed:
+
+
+==============================================================================
+SECTION 5 - PROBLEMS (3 to 5 sentences each)
+==============================================================================
+
+Problem 1. Which defects did make test NOT detect, even though a tool did?
+    For each one, name the tool. What does this tell you about testing alone?
+
+
+Problem 2. make sanitize reported only one error for the nominal input at
+    first, but you found more after fixing it. Why? Which defect did
+    AddressSanitizer find that valgrind did not, and why can't valgrind see it?
+
+
+Problem 3. The starter's checksum matched the expected value for nominal.txt
+    but not for stale.txt. Explain both results, and explain why your fix is
+    not just "a different way to print the number."
+
+
+Problem 4. Explain exactly why make release failed on the starter, starting
+    from the line in main and ending with the error message the program
+    printed.
+
+
+Problem 5. Which Power of Ten violations in the starter did Cobra NOT report?
+    For each one, explain why a pattern-based tool could miss it
+    (Reading 35-2).
+
+
+Problem 6. Your pool holds 64 frames. What happens on the 65th, and why is
+    that better for a spacecraft than what the starter did with burst.txt?
+    (Reading 34-2)
+
+
+Problem 7. Compare test_out/nominal.csv from make test and make blas. Are the
+    two backends' results identical? If a future backend's results differed
+    in the last digit, how should your team decide whether it is still
+    correct? (Reading 33-1 and In-Class 33)
+
+
+==============================================================================
+SECTION 6 - CONFLICT RESOLUTION
+==============================================================================
+
+Your team agreed to a Conflict Resolution Plan in Final Project - Part 0.
+Answer each question in 2 to 4 sentences.
+
+a. Describe one disagreement or obstacle your team had during Part 1. It can
+   be technical (for example, two teammates wanted to fix the same defect
+   different ways) or about teamwork (schedules, workload, communication).
+
+
+b. Which step of your Conflict Resolution Plan did you use (talking as a team,
+   your TA mentor, or the instructor), and what did you agree to?
+
+
+c. Did the agreement work? What evidence do you have?
+
+
+d. What will your team do differently in Part 2?
+
+
+==============================================================================
+SECTION 7 - TEAM CONTRIBUTIONS
+==============================================================================
+
+For each teammate, two or three sentences on what they did. Every teammate
+must read and agree with this section before it is uploaded.
+
+1.
+
+2.
+
+3.
+
+4.
+

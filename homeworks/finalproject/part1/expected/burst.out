@@ -1,0 +1,16 @@
+REJECTED: frame at t=3064 s, frame buffer full
+REJECTED: frame at t=3065 s, frame buffer full
+REJECTED: frame at t=3066 s, frame buffer full
+REJECTED: frame at t=3067 s, frame buffer full
+REJECTED: frame at t=3068 s, frame buffer full
+REJECTED: frame at t=3069 s, frame buffer full
+Loaded 64 frames from burst.txt
+Kept 64 frames
+Channel          min       max      mean    stddev violations
+battery_V     29.497    30.478    30.063     0.300          0
+bus_A          0.799     1.100     0.959     0.085          0
+panel_C       16.414    34.862    25.991     6.233          0
+radio_C       10.051    20.024    14.929     3.059          0
+Checksum: 3794734476
+Wrote 64 frames to test_out/burst.csv
+exit=0

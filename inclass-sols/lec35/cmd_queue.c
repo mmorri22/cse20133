@@ -256,7 +256,12 @@ int main(int argc, char *argv[])
 	fprintf(stdout, "Cancelling command %d... ", cancel_id);
 	fflush(stdout);
 	int status = cancel_command(&pool, &q, cancel_id);
-	fprintf(stdout, "%s\n", (status == 0) ? "cancelled" : "not found");
+	if (status == 0) {
+		fprintf(stdout, "cancelled\n");
+	}
+	else if (status == -1) {
+		fprintf(stdout, "not found\n");
+	}
 
 	if (status == -2 || count_commands(q.head) < 0) {
 		fprintf(stdout, "\nANOMALY: command queue is corrupted.\n");
