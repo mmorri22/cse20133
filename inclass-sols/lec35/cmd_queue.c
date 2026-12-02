@@ -205,7 +205,8 @@ void execute_all(cmd_pool *pool, queue *q)
 	q->tail = NULL;
 }
 
-/* Rule 4: loading moved out of main to keep main short */
+/* Rule 2: the file read is bounded too. Cobra accepts the starter's
+ * while (fscanf(...) == 3) loop, but nothing limits how many lines it reads. */
 void load_commands(cmd_pool *pool, queue *q, FILE *fp)
 {
 	if (!c_assert(pool != NULL) || !c_assert(q != NULL) || !c_assert(fp != NULL)) {
