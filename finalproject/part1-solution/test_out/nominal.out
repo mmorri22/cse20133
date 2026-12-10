@@ -1,0 +1,11 @@
+WARNING: panel_C left its limits 2 times
+Loaded 20 frames from nominal.txt
+Kept 20 frames
+Channel          min       max      mean    stddev violations
+battery_V     29.617    30.458    30.005     0.277          0
+bus_A          0.811     1.097     0.963     0.088          0
+panel_C       15.160    88.461    30.788    19.652          2
+radio_C       10.363    19.855    15.337     2.769          0
+Checksum: 2112012046
+Wrote 20 frames to test_out/nominal.csv
+exit=0

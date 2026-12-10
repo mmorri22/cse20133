@@ -54,7 +54,7 @@
 
 /* Print the statistics table and the checksum.
  * F-11 (Rule 4): moved out of main, which was 80 lines in the starter. */
-static void print_report(const hk_state *hk)
+void print_report(const hk_state *hk)
 {
 	if (!c_assert(hk != NULL)) {
 		return;
