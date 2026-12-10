@@ -1,0 +1,2 @@
+ERROR: bad frame on line 9 of corrupt.txt
+exit=1

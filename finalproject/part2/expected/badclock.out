@@ -1,0 +1,2 @@
+ANOMALY: spacecraft clock unreadable. Data cannot be time-checked.
+exit=1

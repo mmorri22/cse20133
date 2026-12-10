@@ -1,0 +1,12 @@
+WARNING: panel_C left its limits 2 times
+ERROR: could not open /no_such_folder/out.csv for writing
+Downlink time: 1250000 ms = 1250 s + 0/65536 s
+Loaded 20 frames from nominal.txt
+Kept 20 frames
+Channel          min       max      mean    stddev violations
+battery_V     29.548    30.497    30.067     0.315          0
+bus_A          0.833     1.090     0.962     0.069          0
+panel_C       17.366    88.773    31.387    19.142          2
+radio_C       10.383    19.923    15.551     3.218          0
+Checksum: 1835302506
+exit=1

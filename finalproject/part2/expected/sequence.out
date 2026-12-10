@@ -1,0 +1,15 @@
+Downlink time: 2200000 ms = 2200 s + 0/65536 s
+Loaded 16 frames from sequence.txt
+DROPPED: frame at t=2025000 ms, out of sequence
+DROPPED: frame at t=2055000 ms, out of sequence
+DROPPED: frame at t=2055000 ms, out of sequence
+DROPPED: frame at t=3158576 ms, out of sequence
+Kept 12 frames
+Channel          min       max      mean    stddev violations
+battery_V     29.688    30.478    30.179     0.217          0
+bus_A          0.814     1.097     0.958     0.104          0
+panel_C       19.710    28.927    25.003     3.062          0
+radio_C       10.286    19.965    15.362     3.408          0
+Checksum: 1353984204
+Wrote 12 frames to test_out/sequence.csv
+exit=0

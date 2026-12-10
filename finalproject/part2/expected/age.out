@@ -1,0 +1,16 @@
+Downlink time: 8825000 ms = 8825 s + 0/65536 s
+Loaded 20 frames from age.txt
+STALE: frame at t=5000000 ms, age 3825000 ms
+STALE: frame at t=5050000 ms, age 3775000 ms
+STALE: frame at t=5100000 ms, age 3725000 ms
+STALE: frame at t=5150000 ms, age 3675000 ms
+STALE: frame at t=5200000 ms, age 3625000 ms
+Kept 15 frames
+Channel          min       max      mean    stddev violations
+battery_V     29.497    30.497    29.961     0.358          0
+bus_A          0.817     1.090     0.972     0.086          0
+panel_C       15.095    34.714    25.909     6.656          0
+radio_C       10.293    19.418    14.904     3.092          0
+Checksum: 3284948397
+Wrote 15 frames to test_out/age.csv
+exit=0

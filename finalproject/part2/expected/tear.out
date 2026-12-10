@@ -1,0 +1,11 @@
+Downlink time: 4294967296 ms = 4294967 s + 19398/65536 s
+Loaded 20 frames from tear.txt
+Kept 20 frames
+Channel          min       max      mean    stddev violations
+battery_V     29.537    30.437    29.964     0.288          0
+bus_A          0.810     1.073     0.936     0.075          0
+panel_C       15.849    34.793    24.610     6.003          0
+radio_C       10.056    18.751    14.441     2.686          0
+Checksum: 436292804
+Wrote 20 frames to test_out/tear.csv
+exit=0

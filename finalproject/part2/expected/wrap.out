@@ -1,0 +1,11 @@
+Downlink time: 4295092296 ms = 4295092 s + 19398/65536 s
+Loaded 20 frames from wrap.txt
+Kept 20 frames
+Channel          min       max      mean    stddev violations
+battery_V     29.568    30.298    29.982     0.185          0
+bus_A          0.802     1.083     0.931     0.078          0
+panel_C       15.275    34.659    25.072     5.808          0
+radio_C       10.503    18.896    14.395     2.240          0
+Checksum: 921106997
+Wrote 20 frames to test_out/wrap.csv
+exit=0

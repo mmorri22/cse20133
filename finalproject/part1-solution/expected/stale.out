@@ -1,0 +1,13 @@
+Loaded 16 frames from stale.txt
+DROPPED: frame at t=2025 s, time went backwards
+DROPPED: frame at t=2055 s, time went backwards
+DROPPED: frame at t=2055 s, time went backwards
+Kept 13 frames
+Channel          min       max      mean    stddev violations
+battery_V     29.628    30.457    30.098     0.217          0
+bus_A          0.802     1.091     0.947     0.097          0
+panel_C       15.410    34.500    22.842     5.856          0
+radio_C       12.553    19.711    16.226     2.361          0
+Checksum: 3714511282
+Wrote 13 frames to test_out/stale.csv
+exit=0

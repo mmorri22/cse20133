@@ -1,0 +1,15 @@
+WARNING: panel_C left its limits 2 times
+Downlink time: 1165000 ms = 1165 s + 0/65536 s
+Loaded 20 frames from nominal.txt
+STALE: frame at t=1172162 ms, age 4294960134 ms
+STALE: frame at t=1182287 ms, age 4294950009 ms
+STALE: frame at t=1192412 ms, age 4294939884 ms
+Kept 17 frames
+Channel          min       max      mean    stddev violations
+battery_V     29.618    30.497    30.109     0.309          0
+bus_A          0.838     1.090     0.973     0.067          0
+panel_C       17.366    88.773    31.806    20.729          2
+radio_C       10.699    19.923    16.319     2.863          0
+Checksum: 1213730287
+Wrote 17 frames to test_out/future.csv
+exit=0

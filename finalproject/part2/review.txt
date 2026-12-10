@@ -1,0 +1,148 @@
+CSE 20133 - Final Project Part 2 - Mission Time
+TEAM REPORT
+
+Fill in every section, save or print this file as a PDF, and have ONE
+teammate upload it to the Final Project - Part 1 assignment in Canvas.
+Every answer should cite your own tool output, file names, and line numbers.
+Upload your presentation slides, as a PDF, to the same Canvas assignment.
+
+==============================================================================
+SECTION 1 - TEAM
+==============================================================================
+
+Team name:
+Canvas group:
+
+Name                      NetID        Primary responsibility
+1.
+2.
+3.
+4.
+
+Final code location: the fp2 folder in the dropbox of (name and NetID):
+
+Presentation slot booked (date and time):
+
+
+==============================================================================
+SECTION 2 - FINDINGS LOG
+==============================================================================
+
+One entry for every defect or rule violation you found in Part 2, whether a
+test, a tool, or a code review found it, including problems in your Part 1 code
+that the new tests exposed. Number them F-1, F-2, and so on.
+Copy the block below for each finding.
+
+  Finding:      F-
+  Found by:     (test name, sanitize, valgrind, analyze, p10, or code review)
+  Where:        (file, function, and line)
+  Rule:         (Power of Ten rule number and/or SEI CERT C rule, Reading 34-1)
+  Real defect or false positive:
+  What could happen in flight (one sentence):
+  Resolution:   (what you changed, or the deviation number that covers it)
+
+
+==============================================================================
+SECTION 3 - DEVIATIONS
+==============================================================================
+
+Copy each deviation here exactly as it appears at the top of hk_monitor.c.
+
+  DEVIATION D-1
+    Rule:
+    Finding:
+    Why:
+    Evidence:
+    Reviewed:
+
+  DEVIATION D-2
+    Rule:
+    Finding:
+    Why:
+    Evidence:
+    Reviewed:
+
+
+==============================================================================
+SECTION 4 - PROBLEMS (3 to 5 sentences each)
+==============================================================================
+
+Problem 1. Before you used elapsed_ms, what did a Part 1-style comparison
+    (curr->time_ms <= prev->time_ms) do with wrap.txt? Change that one line
+    back if you need to, and cite the output. Explain why the unsigned
+    subtraction in elapsed_ms gives the right answer across the wraparound.
+    (Reading 36-1)
+
+
+Problem 2. sequence.txt contains a frame at t=3158576 ms between frames at
+    2100000 and 2110000 ms. What happened to it in your program, and why?
+    What would the Part 1-style comparison have done to it, and to the frames
+    after it? What could cause a time stamp like this on a spacecraft?
+
+
+Problem 3. In the tear test, the clock reads 4294967295 ms and the timer
+    interrupt fires once, inside your read. Explain step by step what your
+    clock_read does, and what downlink time an unprotected read would have
+    printed. Then explain what your program does in the badclock test, and
+    what a do-while loop with no bound would have done. (Reading 36-2)
+
+
+Problem 4. In the future test, three frames were rejected as STALE with ages
+    over 4.29 billion ms. Where does that number come from, why is rejecting
+    them correct, and what could cause a frame to be time-stamped after the
+    downlink time? (In-Class 36, Step 2)
+
+
+Problem 5. In test_out/wrap.csv, ccsds_seconds jumps from 4294962 to 5 after
+    the wraparound, even though the frames are only 10 seconds apart. Why?
+    Using the 64-bit downlink time, describe how the monitor could reconstruct
+    the full time of each frame. Separately: 100 ms converts to a fraction of
+    6553 instead of 6553.6. Does that truncation make the clock drift? Why or
+    why not? (Reading 36-1, tick_drift.c)
+
+
+Problem 6. Reading 36-2 showed that Cobra did not report ticks_hi and
+    ticks_lo in torn_read.c. What did make p10 report about the clock
+    variables in clock_sim.c on your code? Explain why your team still needs
+    deviation D-2 either way. Both halves are volatile: why is
+    that not enough, and what would real flight hardware use instead?
+
+
+==============================================================================
+SECTION 5 - CONFLICT RESOLUTION
+==============================================================================
+
+Your team agreed to a Conflict Resolution Plan in Final Project - Part 0.
+Answer each question in 2 to 4 sentences.
+
+a. Describe one disagreement or obstacle your team had during Part 2 or while
+   preparing the presentation. It can
+   be technical (for example, two teammates wanted to fix the same defect
+   different ways) or about teamwork (schedules, workload, communication).
+
+
+b. Which step of your Conflict Resolution Plan did you use (talking as a team,
+   your TA mentor, or the instructor), and what did you agree to?
+
+
+c. Did the agreement work? What evidence do you have?
+
+
+d. What would your team do differently on the next team project?
+
+
+==============================================================================
+SECTION 6 - TEAM CONTRIBUTIONS
+==============================================================================
+
+For each teammate, two or three sentences on what they did. Every teammate
+must read and agree with this section before it is uploaded.
+
+1.
+
+2.
+
+3.
+
+4.
+

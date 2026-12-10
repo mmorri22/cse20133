@@ -1,0 +1,17 @@
+Downlink time: 3075000 ms = 3075 s + 0/65536 s
+REJECTED: frame at t=3064000 ms, frame buffer full
+REJECTED: frame at t=3065000 ms, frame buffer full
+REJECTED: frame at t=3066000 ms, frame buffer full
+REJECTED: frame at t=3067000 ms, frame buffer full
+REJECTED: frame at t=3068000 ms, frame buffer full
+REJECTED: frame at t=3069000 ms, frame buffer full
+Loaded 64 frames from burst.txt
+Kept 64 frames
+Channel          min       max      mean    stddev violations
+battery_V     29.497    30.487    29.977     0.277          0
+bus_A          0.800     1.103     0.953     0.096          0
+panel_C       15.128    35.062    24.157     6.275          0
+radio_C       10.160    20.050    14.627     2.967          0
+Checksum: 597569949
+Wrote 64 frames to test_out/burst.csv
+exit=0
